@@ -20,3 +20,24 @@ Hands-on SAP S/4HANA (Client 400) execution walkthroughs covering end-to-end **P
 * **Scope & Master Data:** SG Group (`2608`), SG Plant (`2606`), Purchasing Org (`2700`), Material Group (`0001`) — Airpods (`33644`) & Chargers (`33645`), and approved vendors Bharat Electronics (`2000000924`) & Pune Tech Solutions (`2000000925`).
 * **Strategic Sourcing & Cost Optimization:** 100-point weighted supplier scorecard, RFQ bidding & price comparison (`ME41`, `ME47`, `ME49`), and landed-cost conditions (`PB00`, `RA00`, `FRA1`).
 * **Risk Governance, P2P & KPIs:** Dual-vendor Source List (`ME01`), PR release strategy (`ME54N`), three-way match & payment clearing (`MIGO`, `MIRO`, `MRBR`, `F-53`, `FBL1N`), and KPI tracking (`MD04`, `MB52`, `ME2L`, `ME5A`, `MIR4`).
+
+### 4. Master Data Management & Governance (Week 2)
+* **Scope & Data Structure:** Mapped the SG Group (`2608`), Plant (`2606`), SLoc (`0001`), and Purchasing Org (`2700`) hierarchy across Material Master (`MM01`/`MM02`/`MM17`/`MM60`), Business Partner (`BP` — `FLVN00`/`FLVN01`), Purchasing Info Records (`ME11`/`ME12`), Source Lists (`ME01`), Quota Arrangements (`MEQ1`), and BOMs (`CS01`) for Airpods (`33644`) & Chargers (`33645`).
+* **Data Integrity & Governance Framework:** Addressed duplicate vendor records, unit-of-measure conversions, valuation classes (`BSX`/`WRX`/`PRD`), and stale PIR prices using `OMS9` field validations, maker-checker approvals, controlled mass changes (`MM04`/`MM06`/`XK06`), and a 99% master data accuracy target.
+* **Integration & Impact:** Connected clean master data across MM-FI/CO (`OBYC`), MM-PP (`MD04`/`CS01`), and MM-QM workflows—projecting MIRO invoice blocks down from 14% to under 1.5%, a 45% cut in PO cycle time, and 4.1% direct cost savings (`139,000` INR vs `145,000` INR)[cite: 25].
+
+### 5. Vendor Selection & Evaluation Framework (Week 3)
+* **Qualification & Onboarding:** Built a structured supplier screening checklist (legal identity, GST, bank details, duplicate check, and capacity) before onboarding vendors in `BP` (`FLVN00`/`FLVN01`), `ME11`, `ME01`, and `MEQ1`.
+* **100-Point Weighted Scorecard:** Evaluated Pune Tech Solutions (`2000000925`), Bharat Electronics (`2000000924`), and a hypothetical third bidder (Apex Components Hub) on Total Landed Cost (40 pts), Delivery & OTIF (25 pts), Quality (20 pts), and Risk/Stability (15 pts) via `ME41`, `ME47`, and `ME49` (`PB00`, `RA00`, `FRA1`).
+* **Award & Ongoing Governance:** Awarded Rank 1 Pune Tech Solutions (`92.50/100`, `139,000` INR landed cost) with Bharat Electronics (`90.09/100`) retained as backup on `ME01`, tied to quarterly re-scoring, weekly `ME2L` delivery tracking, and `MRBR`/`FBL1N` reviews[cite: 24].
+
+### 6. End-to-End Procurement Execution & Simulation (Week 4)
+* **PR, Release & Sourcing Flow:** Simulated demand planning in `MD04` (MRP `PD`, lot size `EX`, 7-day lead time), PR creation (`ME51N` — `4000000198`), sequential Release Strategy `70` (`Q1` → `Q2` → `Q3` in `ME54N`), and RFQ bidding/comparison (`ME41`, `ME47`, `ME49` — quotes `8500000180` & `8500000181`).
+* **PO, Goods Receipt & Invoice Match:** Executed PO creation and release (`ME21N`/`ME29N` — `4600003391`), Goods Receipt (`MIGO` `101` — doc `5000004110`, FI doc `5000000136`: Dr `BSX` / Cr `WRX`), three-way match (`MIRO` `5105601050` / `MRBR`), and outgoing payment (`F-53` — `136,220` INR after 2% discount via `SBIN`, cleared in `FBL1N`).
+* **Troubleshooting Playbook:** Documented root causes and standard SAP resolutions for missing releases, source list violations, expired `ME11` prices, closed posting periods (`MMPV`/`OB52`), unextended storage locations (`MMSC`), and `MIRO`/`MRBR` blocks[cite: 23].
+
+### 7. Procurement Performance Analysis & Continuous Improvement (Week 5)
+* **KPI Framework & Benchmarking:** Defined six SAP MM KPIs with standard T-code sources—Cost Savings (`ME49`/`ME1L`), OTIF (`ME2L`/`ME2N`), PR-to-PO Cycle Time (`ME5A`), First-Pass Match Rate (`MIRO`/`MRBR`/`MIR4`), Maverick Spend (`ME01`/`ME11`), and Stock Availability (`MD04`/`MMBE`/`MB52`).
+* **Bottleneck & Root-Cause Diagnosis:** Mapped a two-quarter hypothetical baseline across master data hygiene, process friction, and visibility gaps (6.5-day PR-to-PO cycle, 18% `MRBR` blocks, 84% OTIF, and 11% off-contract spend).
+* **90-Day Improvement Plan:** Designed a three-phase rollout covering master data cleanup (`ME11`/`ME01`/`MEQ1`), automation (`ME59N`, `ME91F`, tolerance tuning), and payment/KPI governance (`F-110`, exception dashboards)—targeting a 72% faster PR-to-PO cycle (1.8 days), 98% first-pass match, 97% OTIF, and 5.2% annualised savings[cite: 22].
+
