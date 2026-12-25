@@ -17,6 +17,6 @@ Hands-on SAP S/4HANA (Client 400) execution walkthroughs covering end-to-end **P
 - **Procurement & Stock Movements:** `ME51N` (PR `9000000638`, Category `L`), `ME21N` (Subcontracting PO `7000000040`, Category `L`), `MB52`, `MIGO` (Movement Type `541` transfer posting `4900002180` & Movement Type `101` + `543` goods receipt/component consumption `5000004236`)
 
 ### 3. Procurement Planning & Strategy Development (Week 1)
-* **Scope & Master Data:** SG Group (`2608`), SG Plant (`2606`), Purchasing Org (`2700`), Material Group (`0001`) — Airpods (`33644`) & Chargers (`33645`), and approved vendors Bharat Electronics (`2000000924`) & Pune Tech Solutions (`2000000925`)[cite: 11].
-* **Strategic Sourcing & Cost Optimization:** 100-point weighted supplier scorecard, RFQ bidding & price comparison (`ME41`, `ME47`, `ME49`), and landed-cost conditions (`PB00`, `RA00`, `FRA1`)[cite: 12, 13].
-* **Risk Governance, P2P & KPIs:** Dual-vendor Source List (`ME01`), PR release strategy (`ME54N`), three-way match & payment clearing (`MIGO`, `MIRO`, `MRBR`, `F-53`, `FBL1N`), and KPI tracking (`MD04`, `MB52`, `ME2L`, `ME5A`, `MIR4`)[cite: 14, 15].
+* **Scope & Master Data:** SG Group (`2608`), SG Plant (`2606`), Purchasing Org (`2700`), Material Group (`0001`) — Airpods (`33644`) & Chargers (`33645`), and approved vendors Bharat Electronics (`2000000924`) & Pune Tech Solutions (`2000000925`).
+* **Strategic Sourcing & Cost Optimization:** 100-point weighted supplier scorecard, RFQ bidding & price comparison (`ME41`, `ME47`, `ME49`), and landed-cost conditions (`PB00`, `RA00`, `FRA1`).
+* **Risk Governance, P2P & KPIs:** Dual-vendor Source List (`ME01`), PR release strategy (`ME54N`), three-way match & payment clearing (`MIGO`, `MIRO`, `MRBR`, `F-53`, `FBL1N`), and KPI tracking (`MD04`, `MB52`, `ME2L`, `ME5A`, `MIR4`).
